@@ -1,0 +1,13 @@
+.env
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.ses
+__pycache__/
+*.pyc
+.venv*/
+data/
+local-models/
+source-index-v2/
+.pytest_cache/
